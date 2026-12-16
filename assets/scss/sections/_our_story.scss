@@ -1,0 +1,71 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.our-story {
+    width: 100%;
+
+    .content {
+        aspect-ratio: 500 / 710;
+        width: 100%;
+        background: url('../../assets/images/our_story_bg.png') no-repeat center / 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        padding-left: 7%;
+        padding-bottom: 15%;
+
+        .title {
+            font-family: $font-MTDPortrait;
+            font-size: 32px;
+            margin-bottom: 0%;
+            color: $title-color;
+        }
+
+        p {
+            font-size: 9px;
+            line-height: 2;
+            margin-top: 4%;
+            padding: 0 28%;
+            text-align: center;
+            text-align-last: center;
+            text-transform: uppercase;
+        }
+
+        &.fr {
+            .title {
+                font-family: $font-gotham;
+                font-size: 27px;
+                margin-bottom: 2%;
+            }
+
+            p {
+                padding: 0 27%;
+                margin-top: 2%;
+                font-size: 12px;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 500px) {
+            .title {
+                font-size: calc((32 / 500) * 100vw);
+            }
+
+            p {
+                font-size: calc((9 / 500) * 100vw);
+            }
+
+            &.fr {
+                .title {
+                    font-size: calc((27 / 500) * 100vw);
+                }
+
+                p {
+                    font-size: calc((12 / 500) * 100vw);
+                }
+            }
+        }
+    }
+
+}

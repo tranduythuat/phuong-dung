@@ -1,0 +1,139 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.dresscode {
+    width: 100%;
+
+    .content {
+        width: 100%;
+        @include flex-center;
+        flex-direction: column;
+
+        .divider {
+            img {
+                max-width: 97px;
+            }
+        }
+
+        .title {
+            font-family: $font-MTDPortrait;
+            font-size: 45px;
+            color: $title-color;
+            margin: 5% 0 3%;
+        }
+
+        .subtext {
+            line-height: 2;
+            margin-bottom: 10%;
+            text-transform: uppercase;
+
+            .bold {
+                font-family: $font-gothamBold;
+                text-transform: uppercase;
+            }
+        }
+
+        .art-01 {
+            margin-bottom: 5%;
+
+            img {
+                max-width: 235px;
+            }
+        }
+
+        .art-02 {
+            margin-bottom: 5%;
+
+            img {
+                max-width: 235px;
+            }
+        }
+
+        .ourstory {
+            margin-top: 15%;
+            padding-bottom: 2%;
+
+            .title {
+                font-family: $font-MTDPortrait;
+                font-size: 31px;
+                color: $title-color;
+                margin-bottom: 5%;
+            }
+
+            .art-02 {
+                margin-bottom: 7%;
+
+                img {
+                    max-width: 197px;
+                }
+            }
+
+            .text {
+                padding: 0 13%;
+
+                p {
+                    text-transform: uppercase;
+                    margin-bottom: 5%;
+                    line-height: 2;
+                    text-align: center;
+                    text-align-last: center;
+                }
+            }
+        }
+
+        @media (max-width: 500px) {
+            &.fr {
+                .title {
+                    font-size: calc((38 / 500) * 100vw);
+                }
+
+                .title-second {
+                    font-size: calc((27 / 500) * 100vw);
+                }
+
+                .subtext {
+                    font-size: calc((15 / 500) * 100vw);
+
+                    p.bold {
+                        font-size: calc((19 / 500) * 100vw);
+                    }
+                }
+
+                .heart-icon {
+                    img {
+                        max-width: calc((18 / 500) * 100vw);
+                    }
+                }
+            }
+
+            .divider {
+                img {
+                    max-width: calc((97 / 500) * 100vw);
+                }
+            }
+
+            .title {
+                font-size: calc((45 / 500) * 100vw);
+            }
+
+            .art-01,
+            .art-02 {
+                img {
+                    max-width: calc((235 / 500) * 100vw);
+                }
+            }
+
+            .ourstory {
+                .title {
+                    font-size: calc((31 / 500) * 100vw);
+                }
+
+                .art-02 {
+                    img {
+                        max-width: calc((197 / 500) * 100vw);
+                    }
+                }
+            }
+        }
+    }
+}

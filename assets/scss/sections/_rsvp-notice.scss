@@ -1,0 +1,69 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.rsvp-notice--fr {
+  border: 1px solid #ead4d8;
+  border-radius: 18px;
+  padding: 2rem 1.5rem;
+  font-family: $font-gotham;
+
+  .swal2-title {
+    color: #bd8391;
+    font-family: $font-gotham;
+    font-size: 25px;
+    font-weight: 400;
+  }
+
+  .swal2-html-container {
+    color: #625256;
+    font-family: $font-gothamBook;
+    line-height: 1.7;
+    font-size: 18px;
+  }
+
+  .rsvp-notice__message,
+  .rsvp-notice__signoff,
+  .rsvp-notice__names {
+    margin: 0;
+  }
+
+  .rsvp-notice__signoff {
+    margin-top: 0.8rem;
+  }
+
+  .rsvp-notice__names {
+    margin-top: 0.35rem;
+    color: #625256;
+    font-family: $font-gothamBook;
+    font-size: 18px;
+  }
+
+  .swal2-confirm {
+    min-width: 120px;
+    border-radius: 999px;
+    font-family: $font-gotham;
+    background: #af838e;
+    font-size: 16px;
+  }
+
+  @media (max-width: 500px) {
+    border-radius: calc((18 / 500) * 100vw);
+
+    .swal2-title {
+      font-size: calc((25 / 500) * 100vw);
+    }
+
+    .swal2-html-container {
+      font-size: calc((18 / 500) * 100vw);
+    }
+
+    .rsvp-notice__names {
+      font-size: calc((18 / 500) * 100vw);
+    }
+
+    .swal2-confirm {
+      min-width: calc((120 / 500) * 100vw);
+      font-size: calc((16 / 500) * 100vw);
+    }
+  }
+}

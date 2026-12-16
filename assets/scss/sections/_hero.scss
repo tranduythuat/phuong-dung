@@ -1,0 +1,48 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.hero {
+    width: 100%;
+
+    .content {
+        aspect-ratio: 800 / 1200;
+        width: 100%;
+        background: url('../../assets/images/couple/hero.jpeg') no-repeat center / cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        padding-top: 15%;
+
+        .label {
+            text-transform: uppercase;
+            font-size: 17px;
+            color: #3f3f3f;
+        }
+
+        .couple-name {
+            font-family: $font-gotham;
+            font-size: 32px;
+            color: rgb(217, 118, 137);
+        }
+
+        .date {
+            color: #000000;
+            font-size: 19px;
+        }
+
+
+        @media (max-width: 500px) {
+            .label {
+                font-size: calc((17 / 500) * 100vw);
+            }
+
+            .couple-name {
+                font-size: calc((32 / 500) * 100vw);
+            }
+
+            .date {
+                font-size: calc((19 / 500) * 100vw);
+            }
+        }
+    }
+}

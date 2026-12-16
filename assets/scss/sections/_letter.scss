@@ -1,0 +1,131 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.letter-section {
+    width: 100%;
+    max-width: 500px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+    overflow-x: hidden;
+    aspect-ratio: 500 / 924;
+    // box-shadow: 0 10px 20px rgba(0, 0, 0, 0.281);
+
+    .content {
+        width: 100%;
+        height: 100%;
+        position: relative;
+
+        &.fr {
+            .group-name {
+                aspect-ratio: 500 / 100;
+                top: 0;
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+
+                .invite-text {
+                    font-size: 14px;
+                    margin-bottom: 0%;
+                    font-family: $font-lora;
+                }
+
+                .guest-name {
+                    font-weight: 600;
+                    font-family: $font-qerginas;
+                    font-size: 23px;
+                    text-align: center;
+                    line-height: 1;
+                    margin: 1% 5%;
+                }
+            }
+        }
+
+        img {
+            position: absolute;
+            width: 100%;
+
+            &.left {
+                max-width: 250px;
+                top: 0;
+                left: 0;
+
+            }
+
+            &.right {
+                max-width: 250px;
+                top: 0;
+                right: 0;
+                transform: scaleX(-1);
+            }
+
+            &.wax {
+                max-width: 100%;
+                top: 45%;
+            }
+        }
+
+        .group-name {
+            width: 100%;
+            top: 2%;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            color: #73342a;
+
+            .invite-text {
+                font-size: 12px;
+                font-family: $font-gothamBook;
+                text-transform: uppercase;
+                margin-bottom: 3%;
+                text-align: center;
+            }
+
+            .guest-name {
+                font-family: $font-MTDPortrait;
+                font-size: 28px;
+                text-align: center;
+            }
+        }
+    }
+
+    @media (max-width: 500px) {
+        .content {
+
+            &.fr {
+                .group-name {
+
+                    .invite-text {
+                        font-size: calc((14 / 500) * 100vw);
+                    }
+
+                    .guest-name {
+                        font-size: calc((23 / 500) * 100vw);
+                    }
+                }
+            }
+
+            img {
+                &.left {
+                    max-width: calc((250 / 500) * 100vw);
+                }
+
+                &.right {
+                    max-width: calc((250 / 500) * 100vw);
+                }
+            }
+
+            .group-name {
+                .invite-text {
+                    font-size: calc((12 / 500) * 100vw);
+                }
+
+                .guest-name {
+                    font-size: calc((32 / 500) * 100vw);
+                }
+            }
+        }
+    }
+}

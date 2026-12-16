@@ -1,0 +1,322 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.rsvp {
+    width: 100%;
+
+    .content {
+        aspect-ratio: 500 / 744;
+        background: url('../../assets/images/rsvp_bg.png') no-repeat center / 90%;
+        width: 100%;
+        font-family: $font-gothamBook;
+        position: relative;
+        padding-top: 20%;
+
+        .flower {
+            position: absolute;
+            bottom: 0%;
+            right: 0;
+            max-width: 111px;
+        }
+
+        .header {
+            padding: 11% 18% 10%;
+
+            .title {
+                font-size: 31px;
+                font-weight: 300;
+                font-family: $font-MTDPortrait;
+                color: $title-color;
+                margin-bottom: 5%;
+                line-height: 1.1;
+            }
+
+            .subtext {
+                line-height: 2;
+                text-align: justify;
+                text-align-last: center;
+                font-size: 10px;
+            }
+
+            hr {
+                border-top: 2px dashed $secondary-color;
+                margin: 8% 0;
+            }
+        }
+
+        .rsvp-form {
+            display: block;
+            padding: 5% 14%;
+
+            &.fr {
+                padding: 0% 8%;
+
+                .button-group {
+                    grid-template-columns: 1fr;
+
+                    .radio-label {
+                        padding: 2%;
+                        aspect-ratio: 192 / 18;
+                        font-size: 12px;
+                        border: 2px solid $title-color;
+                    }
+                }
+
+                .form-group {
+                    .subtitle {
+                        font-size: 15px;
+                        margin-top: 10%;
+                        margin-bottom: 4%;
+                        font-family: $font-gotham;
+                    }
+
+                    input[type="text"],
+                    input[type="number"],
+                    textarea {
+                        font-size: 12px;
+                        border: 2px solid $title-color;
+                    }
+
+                    &.confirm,
+                    &.confirm-stay {
+                        margin-bottom: 10%;
+                    }
+
+                    input::placeholder,
+                    textarea::placeholder {
+                        text-transform: uppercase;
+                    }
+                }
+            }
+
+            .button-group {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 6%;
+
+                .radio-wrapper {
+                    position: relative;
+                }
+
+                .radio-wrapper input[type="radio"] {
+                    position: absolute;
+                    opacity: 0;
+                    cursor: pointer;
+                }
+
+                .radio-label {
+                    display: block;
+                    padding: 4%;
+                    border-radius: 8px;
+                    background: transparent;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                    text-transform: uppercase;
+                    text-align: center;
+                    display: flex;
+                    align-items: center;
+                    border: 1px solid $primary-color;
+                    aspect-ratio: 192 / 42;
+
+                    &:hover {
+                        background: $title-color;
+                    }
+                }
+
+                .radio-wrapper input[type="radio"]:checked+.radio-label {
+                    background: $title-color;
+                    color: $text-color;
+                }
+            }
+
+            .form-group {
+                margin-bottom: 3%;
+
+                input[type="text"],
+                input[type="number"],
+                textarea {
+                    font-family: $font-gothamBook;
+                    width: 100%;
+                    padding: 2% 4%;
+                    border-radius: 8px;
+                    background: transparent;
+                    font-size: 10px;
+                    color: #333;
+                    outline: none;
+                    border: 1px solid $title-color;
+                    transition: border-color 0.3s ease;
+                    // text-transform: uppercase;
+                }
+
+                input[type="text"]:focus,
+                input[type="number"]:focus,
+                textarea:focus {
+                    outline: none;
+                }
+
+                textarea {
+                    aspect-ratio: 500 / 85;
+                    font-family: inherit;
+                    resize: none;
+                }
+
+                input::placeholder,
+                textarea::placeholder {
+                    white-space: pre-line;
+                    color: #333;
+                    /* Cho phép hiển thị xuống dòng trong placeholder */
+                }
+            }
+
+            .form-group.vegetarian {
+                margin-bottom: 18%;
+
+                .subtitle span {
+                    font-size: 16px;
+                    color: $primary-color;
+                    line-height: 2;
+                }
+            }
+
+            .form-group.guest-number {
+                display: flex;
+                justify-content: space-between;
+            }
+
+            .form-group.dietary {
+                margin: 8% 0 10%;
+
+                p {
+                    margin-bottom: 3%;
+                }
+
+                p.subtitle {
+                    margin-bottom: 3%;
+                }
+            }
+
+            .form-group.other {
+                margin-bottom: 8%;
+            }
+
+            .form-group.guest-info {
+                margin-bottom: 2%;
+
+                .dietary-label {
+                    margin-bottom: 2%;
+                }
+
+                .subtitle {
+                    margin-bottom: 3%;
+                }
+            }
+
+
+            .message {
+                text-align: center;
+                margin: 10% 0 4%;
+
+                p {
+                    margin-bottom: 2%;
+                }
+            }
+
+            .submit-btn {
+                width: 39%;
+                padding: 3% 0;
+                background: $primary-color;
+                color: white;
+                border: none;
+                border-radius: 8px;
+                font-weight: 600;
+                font-size: 9.11px;
+                cursor: pointer;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+                transition: background 0.3s ease;
+                margin: 10% 0;
+            }
+
+            .submit-btn:hover {
+                background: $primary-color;
+                opacity: 0.9;
+            }
+
+            .submit-btn:active {
+                transform: scale(0.98);
+            }
+
+        }
+    }
+
+    label {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: $font-gothamBook;
+        margin-bottom: 2%;
+        text-transform: uppercase;
+        font-size: 9.11px;
+    }
+
+    @media (max-width: 500px) {
+        .content {
+            .flower {
+                max-width: calc((111 / 500) * 100vw);
+            }
+
+            .header {
+
+                .title {
+                    font-size: calc((31 / 500) * 100vw);
+                }
+
+                .subtext {
+                    font-size: calc((10 / 500) * 100vw);
+                }
+
+                hr {
+                    border-top: calc((2 / 500) * 100vw) dashed $secondary-color;
+                }
+            }
+
+            .rsvp-form {
+                .button-group {
+                    .radio-label {
+                        border-radius: calc((8 / 500) * 100vw);
+                        border: calc((1 / 500) * 100vw) solid $secondary-color;
+                    }
+                }
+
+                .form-group {
+
+                    input[type="text"],
+                    input[type="number"],
+                    textarea {
+                        font-size: calc((10 / 500) * 100vw);
+                        border-radius: calc((8 / 500) * 100vw);
+                        border: calc((1 / 500) * 100vw) solid $secondary-color;
+                    }
+
+                    textarea {
+                        /* keep aspect-ratio unchanged */
+                    }
+                }
+
+                .submit-btn {
+                    font-size: calc((9.11 / 500) * 100vw);
+                    border-radius: calc((8 / 500) * 100vw);
+                    letter-spacing: calc((1 / 500) * 100vw);
+
+                    &.fr {
+                        font-size: calc((12 / 500) * 100vw);
+                    }
+                }
+            }
+        }
+
+        label {
+            font-size: calc((9.11 / 500) * 100vw);
+        }
+    }
+}
