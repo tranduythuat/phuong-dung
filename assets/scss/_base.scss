@@ -11,6 +11,12 @@ html {
     scroll-behavior: smooth;
 }
 
+html.is-opening,
+html.is-opening body {
+    overflow: hidden;
+    overscroll-behavior: none;
+}
+
 body {
     background-color: rgb(255, 255, 255);
     font-size: 12px;

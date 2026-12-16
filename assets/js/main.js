@@ -180,6 +180,7 @@
       .set(".letter-section", { display: "none" })
       .to(".container .content", {
         onComplete: () => {
+          document.documentElement.classList.remove("is-opening");
           initAnimations();
           ScrollTrigger.refresh();
         }
@@ -188,6 +189,7 @@
     if (!openCard) return;
 
     openCard.addEventListener("click", (e) => {
+      document.documentElement.classList.add("is-opening");
       markCardOpened();
 
       if (audio && audio.paused) {
