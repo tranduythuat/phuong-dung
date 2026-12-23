@@ -35,10 +35,12 @@
             }
 
             .couple-name {
-                font-family: $font-gotham;
+                font-family: $font-MTDPortrait;
                 font-size: 32px;
                 color: $title-color;
-                margin: 5% 0;
+                margin: 2% 0;
+                font-weight: 400;
+                line-height: 2.2;
 
                 &.fr {
                     font-size: 42px;
@@ -91,10 +93,12 @@
             }
 
             .date-time {
-                font-family: $font-gothamBold;
-                font-size: 33px;
+                font-family: $font-MTDPortrait;
+                font-size: 36px;
                 color: $title-color;
                 margin-bottom: 10%;
+                line-height: 2.2;
+                font-weight: 600;
             }
 
             .location-label {
@@ -104,10 +108,12 @@
             }
 
             .location-name {
-                font-family: $font-gothamBold;
+                font-family: $font-MTDPortrait;
                 font-size: 40px;
                 color: $title-color;
                 margin-bottom: 5%;
+                font-weight: 600;
+                line-height: 2.2;
             }
 
             .address {
@@ -172,9 +178,9 @@
                 font-size: 11px;
                 font-family: $font-gothamBold;
                 width: 158px;
-                padding: 1% 0;
                 background-color: $title-color;
                 border-radius: 15px;
+                line-height: 2;
             }
         }
 
@@ -233,7 +239,7 @@
                 }
 
                 .date-time {
-                    font-size: calc((33 / 500) * 100vw);
+                    font-size: calc((36 / 500) * 100vw);
                 }
 
                 .location-name {

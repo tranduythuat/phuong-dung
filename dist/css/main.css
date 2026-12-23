@@ -56,6 +56,7 @@
 html {
   scroll-behavior: smooth;
 }
+
 html.is-opening,
 html.is-opening body {
   overflow: hidden;
@@ -542,7 +543,7 @@ html[lang=en] .gia-tien {
 .hero .content {
   aspect-ratio: 800/1200;
   width: 100%;
-  background: url("../../assets/images/couple/hero.jpeg") no-repeat center/cover;
+  background: url("../../assets/images/couple/hero.jpg") no-repeat center/cover;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -658,10 +659,12 @@ html[lang=en] .gia-tien {
   font-size: 11px;
 }
 .invite .content .invite-text .couple-name {
-  font-family: "SVN-Gotham", sans-serif;
+  font-family: "MTDPortrait", sans-serif;
   font-size: 32px;
   color: #dba7b2;
-  margin: 5% 0;
+  margin: 2% 0;
+  font-weight: 400;
+  line-height: 2.2;
 }
 .invite .content .invite-text .couple-name.fr {
   font-size: 42px;
@@ -681,10 +684,12 @@ html[lang=en] .gia-tien {
   font-family: "SVN-gothamBold", sans-serif;
 }
 .invite .content .location-block-02 .date-time {
-  font-family: "SVN-gothamBold", sans-serif;
-  font-size: 33px;
+  font-family: "MTDPortrait", sans-serif;
+  font-size: 36px;
   color: #dba7b2;
   margin-bottom: 10%;
+  line-height: 2.2;
+  font-weight: 600;
 }
 .invite .content .location-block-02 .location-label {
   text-transform: uppercase;
@@ -692,10 +697,12 @@ html[lang=en] .gia-tien {
   font-weight: 600;
 }
 .invite .content .location-block-02 .location-name {
-  font-family: "SVN-gothamBold", sans-serif;
+  font-family: "MTDPortrait", sans-serif;
   font-size: 40px;
   color: #dba7b2;
   margin-bottom: 5%;
+  font-weight: 600;
+  line-height: 2.2;
 }
 .invite .content .location-block-02 .address {
   font-size: 11px;
@@ -746,9 +753,9 @@ html[lang=en] .gia-tien {
   font-size: 11px;
   font-family: "SVN-gothamBold", sans-serif;
   width: 158px;
-  padding: 1% 0;
   background-color: #dba7b2;
   border-radius: 15px;
+  line-height: 2;
 }
 .invite .content .map-img {
   margin-top: 10%;
@@ -773,7 +780,7 @@ html[lang=en] .gia-tien {
     font-size: 2.2vw;
   }
   .invite .content .location-block-02 .date-time {
-    font-size: 6.6vw;
+    font-size: 7.2vw;
   }
   .invite .content .location-block-02 .location-name {
     font-size: 8vw;
