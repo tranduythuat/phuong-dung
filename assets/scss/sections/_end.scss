@@ -14,6 +14,14 @@
         flex-direction: column;
         padding-top: 10%;
 
+        &.nhatrai {
+            aspect-ratio: 500 / 850;
+
+            .text-block {
+                max-width: 400px;
+            }
+        }
+
         .text-block {
             max-width: 338px;
             width: 100%;
@@ -35,6 +43,12 @@
         }
 
         @media (max-width: 500px) {
+            &.nhatrai {
+                .text-block {
+                    max-width: calc((400 / 500) * 100vw);
+                }
+            }
+
             .text-block {
                 max-width: calc((338 / 500) * 100vw);
             }

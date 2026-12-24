@@ -1084,8 +1084,6 @@ html[lang=en] .gia-tien {
 }
 .rsvp .content .header .subtext {
   line-height: 2;
-  text-align: justify;
-  text-align-last: center;
   font-size: 10px;
 }
 .rsvp .content .header hr {
@@ -1405,6 +1403,12 @@ html[lang=en] .gia-tien {
   flex-direction: column;
   padding-top: 10%;
 }
+.end .content.nhatrai {
+  aspect-ratio: 500/850;
+}
+.end .content.nhatrai .text-block {
+  max-width: 400px;
+}
 .end .content .text-block {
   max-width: 338px;
   width: 100%;
@@ -1426,6 +1430,9 @@ html[lang=en] .gia-tien {
   text-transform: uppercase;
 }
 @media (max-width: 500px) {
+  .end .content.nhatrai .text-block {
+    max-width: 80vw;
+  }
   .end .content .text-block {
     max-width: 67.6vw;
   }
